@@ -1,0 +1,84 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.background {
+	height: 100vh;
+	width: 100vw;
+	background: url('images/background-img.png') no-repeat center center fixed;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+}
+.bird {
+	height: 180px; /* Slightly smaller */
+	width: 150px;  /* Slimmer width for fairer gaps */
+	position: fixed;
+	top: 40vh;
+	left: 30vw;
+	z-index: 100;
+}
+.pipe_sprite {
+	position: fixed;
+	top: 40vh;
+	left: 100vw;
+	height: 45vh; /* Slightly taller for balance */
+	width: 3.5vw; /* Keep narrow pipes */
+	background: radial-gradient(rgba(196, 240, 246, 0.873) 50%, rgb(0, 153, 248));
+	border: 5px solid black;
+}
+.message {
+	position: absolute;
+	z-index: 10;
+	color: black;
+	top: 30%;
+	left: 50%;
+	font-size: 3em;
+	transform: translate(-50%, -50%);
+	text-align: center;
+}
+.messageStyle {
+	background: rgb(1, 179, 255);
+	padding: 30px;
+	box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+	border-radius: 0%;
+}
+.score {
+	position: fixed;
+	z-index: 10;
+	height: 10vh;
+	font-size: 6vh;
+	font-weight: 80;
+	color: white;
+	-webkit-text-stroke-width: 2px;
+	-webkit-text-stroke-color: black;
+	top: 0;
+	left: 0;
+	margin: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.score_val {
+	color: rgb(0, 255, 21);
+	font-weight: bold;
+}
+@media only screen and (max-width: 1080px) {
+	.message {
+		font-size: 50px;
+		top: 50%;
+		white-space: nowrap;
+	}
+	.score {
+		font-size: 8vh;
+	}
+	.bird {
+		width: 160px; /* Slimmer bird on mobile */
+		height: 200px; 
+	}
+	.pipe_sprite {
+		width: 6vw;  /* Narrow pipes on mobile */
+		height: 40vh; /* Balanced gap */
+	}
+}
